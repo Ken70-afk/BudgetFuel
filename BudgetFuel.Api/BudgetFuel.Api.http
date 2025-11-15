@@ -1,0 +1,6 @@
+@BudgetFuel.Api_HostAddress = http://localhost:5038
+
+GET {{BudgetFuel.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

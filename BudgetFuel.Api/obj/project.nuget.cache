@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/H93Gk5WJOQ=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\BudgetFuel\\BudgetFuel.Api\\BudgetFuel.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kenzo\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\Kenzo\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
